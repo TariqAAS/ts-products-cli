@@ -23,4 +23,4 @@ It allows users to perform CRUD operations on a products table.
 Install dependencies:
 
 ```bash
-npm install
+yarn install
