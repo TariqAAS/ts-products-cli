@@ -1,16 +1,26 @@
 # TypeScript CLI Products CRUD
 
-A CLI app to manage products using TypeScript, Sequelize, and PostgreSQL.
+## Description
 
-## Setup
+A command-line application built with TypeScript, Sequelize, PostgreSQL, dotenv, and Commander.
 
-npm install  
-npm run dev list  
+It allows users to perform CRUD operations on a products table.
 
-## Commands
+---
 
-list  
-add "name" price  
-get id  
-update id "name" price  
-delete id  
+## Technologies Used
+
+- TypeScript
+- Sequelize
+- PostgreSQL
+- dotenv
+- Commander
+
+---
+
+## Installation
+
+Install dependencies:
+
+```bash
+npm install
